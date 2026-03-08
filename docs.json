@@ -1,0 +1,22 @@
+[
+  {
+    "title": "Reset Password",
+    "content": "Users can reset their password by navigating to Settings, selecting Security, and clicking Reset Password."
+  },
+  {
+    "title": "Update Profile",
+    "content": "Users can update their personal details by visiting the profile page and clicking the edit profile option."
+  },
+  {
+    "title": "Delete Account",
+    "content": "To delete your account permanently, go to account settings and choose delete account."
+  },
+  {
+    "title": "Subscription Plans",
+    "content": "The platform offers Basic, Pro, and Enterprise subscription plans with different features and pricing."
+  },
+  {
+    "title": "Customer Support",
+    "content": "If you need help, contact customer support through the help center or email support@example.com."
+  }
+]
